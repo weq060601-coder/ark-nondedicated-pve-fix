@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/Setup.cs
+!/SteamLocator.cs
+!/Window.cs
+!/Build.ps1
+!/Verify.ps1
+!/Verify.cs
+!/app.manifest
