@@ -9,12 +9,12 @@ using System.Reflection;
 [assembly: AssemblyTitle("ARK Non-Dedicated PvE Fix")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 [assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyInformationalVersion("1.0.0-beta.1")]
+[assembly: AssemblyInformationalVersion("1.0.0")]
 
 internal static class Setup
 {
     internal const string Relative = @"ShooterGame\Binaries\Win64\ArkAscended.exe";
-    internal const string Version = "v1.0.0-beta.1";
+    internal const string Version = "v1.0.0";
     internal sealed class Build
     {
         internal readonly string Name, Original, Fixed;
@@ -32,6 +32,9 @@ internal static class Setup
     private static readonly byte[] Before = Encoding.Unicode.GetBytes("%s%s -listenserver\0\0");
     private static readonly byte[] After = Encoding.Unicode.GetBytes("%s%s? -listenserver\0");
     private static readonly Build[] Known = {
+        new Build("Steam Build 27411781", 207981920,
+            "EC0DE3A6BB534E0858B07F09ABBF1057CA0F0EF620813B0F701EC4744EC013E3",
+            "8EE1A406F35A975BE898ACF0A1AFD8FE91F100B5F418C53FD6D7787F2702B2A2"),
         new Build("Steam Build 27347080", 207898000,
             "A3807E630E8A660480B53F3093E70AF4F99365981277F9D2D02754207E73E0E3",
             "9C8A5049C5C73768E472538CD66FB7B938A16FC6B3B9EE2F0CB3DC936FFACDD8"),

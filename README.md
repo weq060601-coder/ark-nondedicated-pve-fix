@@ -2,9 +2,9 @@
 
 适用于《方舟：生存飞升》Windows x64 Steam 版的私人非专用房间。供房主排查已经开启 PvE 和飞行抓取，仍然无法抓起原本允许搬运的野生生物的问题。
 
-**[下载独立工具 ARK-PvE-Fix.exe](https://github.com/weq060601-coder/ark-nondedicated-pve-fix/releases/download/v1.0.0-beta.1/ARK-PvE-Fix.exe)** · [版本说明与 SHA-256](https://github.com/weq060601-coder/ark-nondedicated-pve-fix/releases/tag/v1.0.0-beta.1)
+**[下载独立工具 ARK-PvE-Fix.exe](https://github.com/weq060601-coder/ark-nondedicated-pve-fix/releases/latest/download/ARK-PvE-Fix.exe)** · [版本说明与 SHA-256](https://github.com/weq060601-coder/ark-nondedicated-pve-fix/releases/latest)
 
-> **公开测试版** · 已在 Steam Build 27347080 的隔离副本上完成安装和还原校验。该版本的非专用联机抓取效果尚未实测。若仅某种生物无法抓取，请先核实其原版抓取限制。
+> **v1.0.0 正式版** · 作者已在自己的私人非专用 PvE 房间实测，安装后飞行抓取恢复正常。只需房主安装。若仅某种生物无法抓取，请先核实原版物种和负重限制。
 
 ## 使用前须知
 
@@ -23,8 +23,11 @@
 
 | Steam Build | 验证情况 |
 | --- | --- |
-| 27347080 | 本次用主程序副本完成修补、重复操作、还原与逐字节比对，联机表现待确认 |
+| 27411781 | 新增支持，已在隔离副本上验证安装、重复操作、还原和逐字节比对 |
+| 27347080 | 先前已在隔离副本上验证安装、重复操作、还原和逐字节比对 |
 | 26821536 | 沿用旧版原始和修补后文件的校验记录，本次没有重测该版本 |
+
+表中列出的是文件验证结果。作者的联机实测仅反映其个人游戏环境。
 
 工具只识别完整 SHA-256 与内置记录一致的文件。其他版本、不同签名或其他修改均可能不匹配。游戏更新后请重新检查，无需重复安装已经生效的修复。若使用过其他整合包，请优先使用原安装器还原，避免安装记录冲突。
 

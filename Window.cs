@@ -47,7 +47,7 @@ internal sealed class Window : Form
         ClientSize = new Size(672, 421);
         BackColor = Color.White;
         Caption("非专用主机  /  PvE 抓取修复", 24, 15, 468, 42, 17, Ink, true);
-        Caption("测试版   " + Setup.Version, 480, 20, 180, 32, 9, Green, true);
+        Caption("正式版   " + Setup.Version, 480, 20, 180, 32, 9, Green, true);
         Caption("仅限 Steam Windows 房主使用。请先退出游戏并暂停游戏更新。", 25, 58, 626, 28, 10, Muted, false);
         Caption("游戏目录或 ArkAscended.exe", 25, 101, 555, 24, 10, Ink, true);
         games.SetBounds(27, 132, 513, 32);
@@ -59,7 +59,7 @@ internal sealed class Window : Form
         digest.Font = new Font("Consolas", 13, FontStyle.Regular, GraphicsUnit.Pixel);
         Caption("请先开启 PvE 和飞行生物抓取。工具只修正主机启动参数，不改存档或 Mod。"
               + "\r\n修改会影响原程序的数字签名。使用受保护的联机模式前请先还原。"
-              + "\r\n本版已验证文件可还原，当前版本的非专用联机抓取效果仍待实测。",
+              + "\r\n作者在私人非专用房间实测抓取已恢复。原版物种和负重限制仍然适用。",
               25, 243, 625, 95, 10, Muted, false);
         check = ActionButton("重新检测", 27, 350, 132, 44, false);
         change = ActionButton("安装修复", 456, 350, 188, 44, true);
